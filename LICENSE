@@ -1,0 +1,31 @@
+Signal Net 2.0
+Copyright (C) 2026 Signal Net contributors
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+SPDX-License-Identifier: GPL-3.0-or-later
+
+-------------------------------------------------------------------------------
+NOTE FOR MAINTAINERS
+-------------------------------------------------------------------------------
+This file currently contains the GPLv3 *notice*, not the full license text.
+Before the first public release, replace this file with the complete,
+verbatim text of the GNU General Public License version 3, available at:
+
+    https://www.gnu.org/licenses/gpl-3.0.txt
+
+The full verbatim text is a legal requirement for distribution under the GPL.
+GPL-3.0 was chosen for one-way compatibility with Briar's Bramble protocol
+implementation (GPLv3). If the project later vendors AGPL or LGPL components
+(e.g. Codec 2 is LGPL-2.1, which is GPL-compatible), revisit this choice.
